@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generator": "Aqua",
+  "generatorVersion": "1.6.0",
+  "brandingTemplateVersion": 1,
+  "repository": "As-ish/Leetcode-Dsa",
+  "account": "As-ish",
+  "uniqueProblems": 0,
+  "difficulty": {
+    "easy": 0,
+    "hard": 0,
+    "medium": 0,
+    "unknown": 0
+  },
+  "languages": {},
+  "platforms": {}
+}
